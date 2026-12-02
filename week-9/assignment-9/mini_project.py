@@ -82,10 +82,6 @@ countries = fetch_countries()
 if not countries:
     exit()
 
-countries = fetch_countries()
-if not countries:
-    exit()
-
 while True:
     print("\n=== Country Explorer ===")
     print("1. Search by name")

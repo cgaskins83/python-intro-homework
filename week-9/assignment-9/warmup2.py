@@ -7,15 +7,15 @@ def fetch_age_data(name):
     try: 
         response = requests.get(url, params=params)
         response.raise_for_status()
-        data == response.json()
+        data = response.json()
     except requests.exceptions.RequestException as e: 
         print(f"Error fetching data: {e}")
         return None    
 
     cleaned = {
-        "name": data[name],
-        "age": date[age],
-        "birthday": deta.get("birthday", "Not available")
+        "name": data["name"],
+        "age": data["age"],
+        "birthday": data.get("birthday", "Not available"),
     }
     return cleaned
 
